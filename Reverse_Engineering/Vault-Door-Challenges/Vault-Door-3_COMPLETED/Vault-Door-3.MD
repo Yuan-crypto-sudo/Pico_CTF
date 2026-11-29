@@ -38,6 +38,7 @@ Together they write every buffer slot exactly once, so the scramble is a permuta
 If `buffer[i] = password[src]` and the buffer must equal the target, then `password[src] = target[i]`.
 
 python:
+```
 target = "jU5t_a_sna_3lpm15ge42_u_4_mbr248"
 password = ["?"] * 32
 
@@ -51,6 +52,8 @@ for i in range(31, 16, -2):
     password[i] = target[i]
 
 print("academy{" + "".join(password) + "}")
+
+```
 
 academy{jU5t_a_s1mpl3_an4gr4m_4_u_2be258}
 
