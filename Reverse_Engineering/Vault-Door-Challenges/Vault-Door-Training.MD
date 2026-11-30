@@ -37,8 +37,10 @@ class VaultDoorTraining {
 The source code comprises 2 functions: main and checkPassword.
 
 `vaultDoor` is an object created from the `VaultDoorTraining` class, which enables us to call non-static methods such as `checkPassword()`.
+
 `scanner` is a scanner created that reads from standard input (System.in).
 `scanner.next()` reads the next whitespace-delimited token entered by the user and stores it in a string variable `userInput`.
+
 `.substring()` extracts characters from the string `userInput` with exclusions such as `"academy{".length()`, which is the first 8 characters of the string, and `userInput.length()-1`, which is the last character of the string. It then stores it in the string `input`.
 
 It then proceeds with an if-else statement that calls the boolean function `checkPassword()` and passes the input string to it.
