@@ -34,7 +34,7 @@ class VaultDoorTraining {
 }
 ```
 
-The source code comprises 2 functions: main and checkPassword.
+The source code comprises 2 functions: `main()` and `checkPassword()`.
 
 `vaultDoor` is an object created from the `VaultDoorTraining` class, which enables us to call non-static methods such as `checkPassword()`.
 
