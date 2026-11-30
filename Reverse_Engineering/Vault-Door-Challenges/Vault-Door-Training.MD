@@ -1,4 +1,4 @@
-# Vault-Door-Training — Reverse Engineering [EASY]
+# Vault Door Training — Reverse Engineering [EASY]
 
 > Flag: academy{w4rm1ng_Up_w1tH_jAv4_69bd4dc7adf}
 
