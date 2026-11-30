@@ -112,7 +112,7 @@ Now for the loop, `password = ["?"] * 32` creates a list containing 32 question 
 
 `for idx, ch in pairs:` iterates through the list of (idx, ch) tuples returned by `re.findall`, and unpacks each tuple into two loop variables: `idx, ch`.
 
-In `password[int(idx)] = ch`: `int(idx)` converts the string into an integer so it can be a list index in Python. `password[idx] = ch' writes the 'ch' directly into the index[], which overwrites the slot's "?".
+In `password[int(idx)] = ch`: `int(idx)` converts the string into an integer so it can be a list index in Python. `password[idx] = ch` writes the `ch` directly into the index[], which overwrites the slot's "?".
 
 `print("academy{" + "".join(password) + "}")` formats the password into the flag, and `"".join` converts the password into a string, where `""` is the separator, which means there are no whitespaces between the characters, and `.join()`, which is actually the one that combines the list's elements into a single string.
 
