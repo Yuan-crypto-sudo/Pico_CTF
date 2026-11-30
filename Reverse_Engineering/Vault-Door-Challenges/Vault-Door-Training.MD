@@ -1,8 +1,8 @@
-Vault Door Training — Reverse Engineering [EASY]
+# Vault Door Training — Reverse Engineering [EASY]
 
 Flag: academy{w4rm1ng_Up_w1tH_jAv4_69bd4dc7adf}
 
-1. Analysis
+## 1. Analysis
 
 The challenge provided me with only one file. Specifically, the Java source code below:
 
@@ -42,7 +42,7 @@ The function then accepts the argument into its local string `password` and retu
 
 After returning to `main`, if the bool is true, access is granted, else, it’s denied.
 
-2. Script and Explanation
+## 2. Script and Explanation
 
 ```bash
 python3 -c 'print("academy{" + "w4rm1ng_Up_w1tH_jAv4_69bd4dc7adf" + "}")'
@@ -50,7 +50,7 @@ python3 -c 'print("academy{" + "w4rm1ng_Up_w1tH_jAv4_69bd4dc7adf" + "}")'
 
 Although a script was unnecessary to find the flag, I still wanted to practice with scripts, and the one above is what I researched online for the flag to be returned in the format it's intended.
 
-3. Learning
+## 3. Learning
 
 1. Hardcoded secrets in source code are the easiest bug to find.
 2. Read the code around the check, not just the check.
