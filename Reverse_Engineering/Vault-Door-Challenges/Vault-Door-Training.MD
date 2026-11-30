@@ -1,12 +1,11 @@
-# Vault Door Training — Reverse Engineering [EASY]
+Vault Door Training — Reverse Engineering [EASY]
 
-> Flag: academy{w4rm1ng_Up_w1tH_jAv4_69bd4dc7adf}
+Flag: academy{w4rm1ng_Up_w1tH_jAv4_69bd4dc7adf}
 
-## 1. Analysis
+1. Analysis
 
-The challenge provided me only one file. Specifically, the java source code below:
+The challenge provided me with only one file. Specifically, the Java source code below:
 
-```java
 import java.util.*;
 
 class VaultDoorTraining {
@@ -28,31 +27,29 @@ class VaultDoorTraining {
     }
 }
 
-```
 
-The source code composes 2 functions; `main` and `checkPassword`.
+The source code comprises 2 functions: main and checkPassword.
 
-`vaultDoor` is an object created from the VaultDoorTraining class, which enables us to call non-static methods sucj as `checkPassword()`.
-`scanner` is a scanner created that reads from standard input (System.in).
-`scanner.next()` reads the next whitespace-delimited token entered by the user and stores it in a string variable `userInput`.
-`.substring()` extracts characters from the string `userInput` with exclusions such as `"academy{".length()`, which is the first 8 characters of the string and `userInput.length()-1`, which is teh last character of the string. It then stores it in string `input`.
+vaultDoor is an object created from the VaultDoorTraining class, which enables us to call non-static methods such as checkPassword().
+scanner is a scanner created that reads from standard input (System.in).
+scanner.next() reads the next whitespace-delimited token entered by the user and stores it in a string variable userInput.
+.substring() extracts characters from the string userInput with exclusions such as "academy{".length(), which is the first 8 characters of the string, and userInput.length()-1, which is the last character of the string. It then stores it in the string input.
 
-It then proceeds with an if-else statement that calls the boolean function `checkPassword` and passes the `input` string to it. 
+It then proceeds with an if-else statement that calls the boolean function checkPassword and passes the input string to it.
 
-The function then accepts the argument into its local string `password` and returns a boolean expression after it uses `.equals()` to compare `password` to a hardcoded string `"w4rm1ng_Up_w1tH_jAv4_69bd4dc7adf"`.
+The function then accepts the argument into its local string password and returns a boolean expression after it uses .equals() to compare password to a hardcoded string "w4rm1ng_Up_w1tH_jAv4_69bd4dc7adf".
 
-After returning to `main`, if the bool is true the access is granted, else it's denied.
+After returning to main, if the bool is true, access is granted, it’s denied.
 
-## 2. Script and Explanation
-```bash
+2. Script and Explanation
+
 python3 -c 'print("academy{" + "w4rm1ng_Up_w1tH_jAv4_69bd4dc7adf" + "}")'
-```
 
-Although a script was unecessary to find the flag, I still wanted to practice woth scripts and the one above is what i researched online for the flag to be returned in the format its intended.
+Although a script was unnecessary to find the flag, I still wanted to practice with scripts, and the one above is what I researched online for the flag to be returned in the format it's intended.
 
+3. Learning
 
-## 3. Learning
 1. Hardcoded secrets in source code are the easiest bug to find.
 2. Read the code around the check, not just the check.
-3. I learned to use a simple python script to save the flag.
+3. I learned to use a simple Python script to save the flag.
 4. A whitespace-delimited token is a contiguous sequence of characters separated from other text by whitespace characters.
