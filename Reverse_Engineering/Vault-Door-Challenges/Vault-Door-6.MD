@@ -51,8 +51,6 @@ class VaultDoor6 {
 `if (((passBytes[i] ^ 0x55) - myBytes[i]) != 0) return false;`. Subtracting and comparing to 0 is the same as `(passBytes[i] ^ 0x55) == myBytes[i]`.
 The key is one constant value `0x55`, for every byte.
 
-### 2. The stored array
-
 32 bytes in hex (`0x3b, 0x65, 0x21, 0xa, ...`).
 Values like `0xa` are just `0x0a` without the leading zero.
 All values are below `0x80`, so nothing is negative.
