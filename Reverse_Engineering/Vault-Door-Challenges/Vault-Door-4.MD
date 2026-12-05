@@ -65,7 +65,7 @@ if (passBytes[i] != myBytes[i]) {
 
 To find the actual password, first convert each byte of `myBytes` into an ASCII character and combine them into a string in the same order as `myBytes`.
 
-### 3. Script and Explanation
+### 2. Script and Explanation
 
 ```python
 decimal = [106, 85, 53, 116, 95, 52, 95, 98]
@@ -82,7 +82,7 @@ Java's octal `0142` must be written `0o142` in Python.
 My first answer was only 24 characters because I forgot the fourth row (already characters).
 Checking `len(result)` against the loop bound (`i<32`) caught it.
 
-### 4. Learning
+### 3. Learning
 
 1. Decimal, hex, and octal are just different ways of writing the same byte.
 2. `chr()` turns a number into its ASCII character.
