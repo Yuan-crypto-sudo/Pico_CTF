@@ -89,7 +89,7 @@ print("academy{" + result + "}")
 
 To reverse the packing, I extracted each byte using a loop of the given shifts and back into their respective places in an 8-bit format and a mask `0xFF` to turn the remaining binaries in the upper bytes to 0 and only preserve the lowest byte:
 
-## 4. Learning
+### 4. Learning
 
 1. Packing is `(a << 24) | (b << 16) | (c << 8) | d`, and unpacking is `(n >> shift) & 0xFF`.
 2. Two hex digits are exactly one byte, so hex is the natural way to read packed data, and we can use a loop or nested loop to unpack combined values.
