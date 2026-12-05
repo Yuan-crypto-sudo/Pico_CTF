@@ -7,7 +7,7 @@
 The password is scrambled through a bit-switching program.
 Hint: Draw a diagram to illustrate which bits are being switched in the scramble() method, then figure out a sequence of bit switches to undo it. You should be able to reuse the switchBits() method as is.
 
-## 1. Analysis
+### 1. Analysis
 
 ```java
 import java.util.*;
@@ -163,7 +163,7 @@ print("academy{" + password +"}")
 
 The script explainations are divided to each part above due to the lengthy writing.
 
-## 3. Learning
+### 3. Learning
 
 1. Python stores the numerical values as integers. When you print a list directly, Python displays its integer elements in decimal notation, so you don't need to convert hexadecimal into decimal before converting it into binary. Python already understands 0xF4 as the integer 244. You can directly use: binary = format(0xF4, '08b').
 2. Object.equal() compares 2 labels and returns true if both are the exact same instance in memory. On the other hand, Object.equals(arr,arr) actually looks inside both arrays and checks if their lengths match, and compares every element one by one.
