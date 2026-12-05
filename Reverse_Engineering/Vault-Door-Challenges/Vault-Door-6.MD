@@ -57,7 +57,7 @@ All values are below `0x80`, so nothing is negative.
 
 According to the alegbaraic expression from the Hint: XOR undoes itself, so we just have to XOR the stored bytes with the same key to get the password back.
 
-### 3. Script and Explanation
+### 2. Script and Explanation
 
 ```python
 my_bytes = [
@@ -75,7 +75,7 @@ print("academy{" + result + "}")
 
 There is nothing new in this python script, besides the bit operator XOR `b ^ key` being incorporated in the loop is XOR each byte of `my_bytes` and revert them backt o their original values.
 
-### 4. Learning
+### 3. Learning
 
 1. XOR is its own inverse: if `a ^ k = b`, then `b ^ k = a`.
 2. A loop like `buf[i] ^= key` in a decompiler means: run the same loop over the stored data (same as buf[i] = buf[i] ^ key).
