@@ -51,8 +51,6 @@ class VaultDoor5 {
 
  My input's bytes is first URL-encoded: `String urlEncoded = urlEncode(password.getBytes());`, then that result is base64-encoded: `String base64Encoded = base64Encode(urlEncoded.getBytes());`. `expected` is the final base64 string.
 
-### 2. What each step does
-
 `urlEncode` writes every byte as `%` plus two hex digits (format `%%%2x`), even for letters.
 For example, `c` becomes `%63`.
 
@@ -61,7 +59,7 @@ which confirms the URL-encoded layer inside.
 
 The Java applies URL encoding, then Base64. To undo it, reverse the order: base64-decode first, then URL-decode.
 
-### 3. Script and Explanation
+### 2. Script and Explanation
 
 ```python
 import base64
@@ -86,7 +84,7 @@ print("academy{" + result + "}")
 
 `result = unquote(step1)` converts percent-encoded characters into normal characters. Afterwards, we print the result or the flag in its format.
 
-### 4. Learning
+### 3. Learning
 
 1. With layered encodings, undo the latest layer first (reverse order).
 2. `%XX` is one ASCII byte in hex.
