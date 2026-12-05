@@ -1,5 +1,6 @@
 ## Repository Structure
 
+```text
 pico_ctf/
 ├── README.md
 ├── File-Run-Challenges/
@@ -22,9 +23,11 @@ pico_ctf/
     ├── GDB_baby-step-2_COMPLETED/
     ├── GDB_baby-step-3_COMPLETED/
     └── GDB_baby-step-4_COMPLETED/
+```
 
 ## Progress Tracker
 
+```text
 | Challenge | Category | Status | Technique |
 |---|---|---|---|
 | Vault Door Training | Reverse Engineering  | Completed              | Hardcoded password 
@@ -43,6 +46,7 @@ pico_ctf/
 | GDB baby step 2     | Reverse Engineering  | Completed              | Loop result in `eax` (gdb) |
 | GDB baby step 3     | Reverse Engineering  | Completed              | Examining memory byte by byte (gdb) |
 | GDB baby step 4     | Reverse Engineering  | Completed              | gdb register and call analysis |
+```
 
 ## Skills Practiced So Far
 
